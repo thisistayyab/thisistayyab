@@ -31,7 +31,7 @@ View all repositories → [github.com/thisistayyab?tab=repositories](https://git
 
 ## Let's Connect
 
-- **Portfolio**: [thisistayyab.vercel.app](https://thisistayyab.dev)
+- **Portfolio**: [thisistayyab.dev](https://thisistayyab.dev)
 - **Email**: thisistayyab@outlook.com
 - **LinkedIn**: [linkedin.com/in/thisistayyab](https://linkedin.com/in/thisistayyab)
 
