@@ -1,52 +1,42 @@
 # Tayyab Aslam
 
-I’m a full-stack web application developer with a strong focus on the MERN stack (MongoDB, Express.js, React.js, Node.js).
-I specialize in building clean, scalable, and production-ready web apps from scratch. My experience includes building custom admin dashboards for CRMs, responsive portfolio websites, e-commerce platforms, and real-time web applications. I approach every project with attention to performance, maintainability, and a strong understanding of user experience.
+I'm a full-stack engineer focused on building SaaS products, commerce systems, and real-time web apps. I handle everything from database design and backend APIs to clean, fast React and Next.js interfaces.
 
-I have solved over 1000 problems on LeetCode using C++ and have delivered multiple production-ready web apps. I combine deep algorithmic knowledge with real-world development experience.
+I've solved over 1,150 algorithmic problems in C++ on LeetCode and bring that same problem-solving discipline to writing reliable, maintainable production code.
 
-## Key Skills
+---
 
-- **Languages**: JavaScript, C++, HTML5, CSS3, Python
-- **Frontend**: React.js, Next.js, Redux Toolkit, Tailwind CSS, Framer Motion
-- **Backend**: Node.js, Express.js, MongoDB, Mongoose, REST APIs, JWT Auth
-- **Tools**: Git, GitHub, VS Code, Vite, Postman, Firebase, Figma
-- **Other**: Data Structures & Algorithms, Competitive Programming, Web Security
+### Tech Stack
 
-## Projects
+- **Languages:** TypeScript, JavaScript, C++, Python, SQL, HTML5, CSS3
+- **Frontend:** React, Next.js, Tailwind CSS, Accessibility (WCAG)
+- **Backend & Real-Time:** Node.js, FastAPI, REST APIs, WebRTC, Socket.IO, Playwright
+- **Databases & Tools:** PostgreSQL, Supabase, MongoDB, Firebase, Git, Vercel, Render
 
-- **Taylance CRM** – Custom CRM web app for client and project management (MERN stack)
-- **NewsWave** – News aggregator with live API feeds and category filtering (React)
-- **EditWave** – Custom text editor with advanced formatting features (React)
-- **Taynio-Chat** – Online chat app with advanced security
-- **Python AI Projects** – Collection of AI/ML scripts and models in Python
+---
 
-View all repositories → [github.com/thisistayyab?tab=repositories](https://github.com/thisistayyab?tab=repositories)
+### Featured Projects
 
-## Development Philosophy
+- **[AuditBloc](https://thisistayyab.dev)** — Automated WCAG accessibility and GDPR compliance auditing tool built with Next.js 16, Playwright, and Supabase.
+- **[Tillqorin POS](https://thisistayyab.dev)** — Multi-module retail point-of-sale and commerce system handling real-time inventory, billing, and thermal receipt printing with React and Node.js.
+- **[Relay](https://thisistayyab.dev)** — Zero-server peer-to-peer file transfer and state sync app built with WebRTC DataChannels and Socket.IO.
 
-- Build from scratch with precision and clarity
-- Focus on performance, accessibility, and responsiveness
-- Always learn, improve, and contribute
+View more repositories → [github.com/thisistayyab?tab=repositories](https://github.com/thisistayyab?tab=repositories)
 
-## Let's Connect
+---
 
-- **Portfolio**: [thisistayyab.dev](https://thisistayyab.dev)
-- **Email**: thisistayyab@outlook.com
-- **LinkedIn**: [linkedin.com/in/thisistayyab](https://linkedin.com/in/thisistayyab)
+### How I Work
 
+- **Build from the ground up:** Design clean schemas and predictable APIs instead of patching over messy boilerplate.
+- **Keep it fast and accessible:** Pay close attention to query speed, payload size, and responsive UI across devices.
+- **Own the whole stack:** Ship complete features from initial architecture through deployment and production monitoring.
 
-<!--
-**thisistayyab/thisistayyab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### Let's Connect
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Available for SaaS builds, API performance work, and AI workflow integrations via **[Taylance Tech](https://thisistayyab.dev)**.
+
+- **Portfolio:** [thisistayyab.dev](https://thisistayyab.dev)
+- **Email:** [thisistayyab@outlook.com](mailto:thisistayyab@outlook.com)
+- **LinkedIn:** [linkedin.com/in/thisistayyab](https://www.linkedin.com/in/thisistayyab)
